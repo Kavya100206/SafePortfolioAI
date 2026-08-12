@@ -1,0 +1,52 @@
+__pycache__/
+*.pyc
+*.pyo
+runs/
+.env
+.venv/
+venv/
+node_modules/
+.DS_Store
+
+# Planning / local-only docs — must not go to the graded repo
+context.md
+implementation_plan.md
+walkthrough.md
+task.md
+NOTES_draft.md
+
+# All markdown except README.md and NOTES.md
+*.md
+!README.md
+!NOTES.md
+
+# Test output and scratch
+*.log
+*.jsonl.out
+
+# Local run artifacts
+runs/
+*.scorecard.json
+scratch_team_test.py
+scratch_agno_test.py
+groq_proxy.py
+test_passthrough.py
+patch_*.py
+context.md
+task.md
+.env
+
+# Scratch and log files
+agno_function.py
+filter_*.py
+groq_proxy.py
+patch_*.py
+q3_docker_logs.txt
+run_all.sh
+run_verification.py
+run_qualifying.py
+test_agno_*.py
+test_agents_path.py
+test_passthrough.py
+test_smoke_*.py
+context.md

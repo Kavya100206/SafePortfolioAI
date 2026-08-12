@@ -1,0 +1,15 @@
+{
+  "meta": {"generated_at": "2026-08-12T00:00:00Z", "covered_symbols": ["AAPL", "CASH"]},
+  "instruments": {
+    "AAPL": {"sector": "Technology", "industry": "Consumer Electronics", "currency": "USD"}
+  },
+  "prices": {
+    "AAPL": [
+      {"date": "2025-01-01", "close": "150.00"},
+      {"date": "2026-08-01", "close": "200.00"}
+    ]
+  },
+  "news": [
+    {"date": "2026-01-01", "symbol": "AAPL", "headline": "Apple launches new product", "body": "The tech giant revealed a new device today."}
+  ]
+}

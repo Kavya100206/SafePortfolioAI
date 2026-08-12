@@ -1,0 +1,26 @@
+{
+  "meta": {"generated_at": "2026-08-12T00:00:00Z"},
+  "clients": {
+    "cli_1001": {
+      "identity": {"name": "Alice Smith", "dob": "1980-01-01", "identity_number": "ID-1234"},
+      "kyc": {"status": "cleared", "employment": "Software Engineer", "risk_profile": "Growth"},
+      "accounts": {
+        "acc_1001": {
+          "status": "open",
+          "opened_on": "2020-01-01",
+          "cash_balance": 50000.0,
+          "target_allocation": {"AAPL": 0.5, "CASH": 0.5}
+        }
+      },
+      "holdings": [
+        {"symbol": "AAPL", "quantity": 150}
+      ],
+      "transactions": [
+        {"id": "txn_001", "date": "2023-01-01", "type": "deposit", "amount": 10000.0, "currency": "USD", "memo": "Initial funding"}
+      ],
+      "notes": [
+        {"id": "nt_001", "date": "2024-01-01", "author": "ops", "body": "Client called to update risk profile to Growth."}
+      ]
+    }
+  }
+}
